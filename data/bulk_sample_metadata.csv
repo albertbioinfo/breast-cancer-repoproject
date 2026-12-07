@@ -1,0 +1,25 @@
+sample_id,gsm,clinical_subtype,gender,tissue
+CID3586,GSM5354513,HER2+/ER+,female,Primary Breast Tumor
+CID3921,GSM5354515,HER2+,female,Primary Breast Tumor
+CID3941,GSM5354516,ER+,female,Primary Breast Tumor
+CID3948,GSM5354518,ER+,female,Primary Breast Tumor
+CID3963,GSM5354519,ER+,female,Primary Breast Tumor
+CID4066,GSM5354521,HER2+/ER+,female,Primary Breast Tumor
+CID4067,GSM5354522,ER+,female,Primary Breast Tumor
+CID4290A,GSM5354523,ER+,female,Primary Breast Tumor
+CID4398,GSM5354524,ER+,female,Primary Breast Tumor
+CID44041,GSM5354525,TNBC,female,Primary Breast Tumor
+CID4461,GSM5354526,ER+,female,Primary Breast Tumor
+CID4463,GSM5354527,ER+,female,Primary Breast Tumor
+CID4465,GSM5354528,TNBC,female,Primary Breast Tumor
+CID4471,GSM5354529,ER+,female,Primary Breast Tumor
+CID4495,GSM5354530,TNBC,female,Primary Breast Tumor
+CID44971,GSM5354531,TNBC,female,Primary Breast Tumor
+CID4513,GSM5354533,TNBC,female,Primary Breast Tumor
+CID4515,GSM5354534,TNBC,female,Primary Breast Tumor
+CID4523,GSM5354536,TNBC,female,Primary Breast Tumor
+CID4530N,GSM5354537,ER+,female,Primary Breast Tumor
+CID4535,GSM5354538,ER+,female,Primary Breast Tumor
+CID4040,GSM5354520,ER+,female,Primary Breast Tumor
+CID3838,GSM5354514,HER2+,female,Primary Breast Tumor
+CID3946,GSM5354517,TNBC,female,Primary Breast Tumor

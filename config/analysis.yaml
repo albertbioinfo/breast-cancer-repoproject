@@ -1,0 +1,23 @@
+dataset: GSE176078
+data_origin: GEO processed matrices; not raw EGA FASTQ
+contrast:
+  numerator: TNBC
+  denominator: ER+
+  excluded_clinical_subtypes:
+  - HER2+
+  - HER2+/ER+
+  ambiguous_samples:
+  - CID3963
+  ambiguous_sample_policy: exclude from primary TNBC versus ER+ analysis; evaluate
+    both labels in sensitivity analyses
+  source_primary: Supplementary Table 1 IHC and GEO sample clinical_subtype; discordant
+    single-cell metadata excluded for robustness
+random_seed: 42
+multiple_testing: benjamini-hochberg
+gene_sets: references/gene_sets/gene_sets.json
+single_cell_gene_sets: references/gene_sets/single_cell_gene_sets.json
+single_cell_min_cells_per_compartment: 20
+association_bootstraps: 2000
+notes_on_config: Informational record; defaults are implemented in scripts/run_analysis.py
+notes: No EGA protected raw reads included; archive named raw_counts is a gzipped
+  tar containing processed Salmon-derived estimated counts.

@@ -1,0 +1,4 @@
+signature,source_genes,retained_genes,coverage,missing_genes
+IFN-gamma response,200,194,0.97,CCL7;HLA-G;MARCHF1;RIGI;TMT1B;WARS1
+T cells,49,48,0.9795918367346939,CCL4L2
+B cells,47,44,0.9361702127659575,FCMR;VPREB1;VPREB3

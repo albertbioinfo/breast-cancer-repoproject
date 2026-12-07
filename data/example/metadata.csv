@@ -1,0 +1,7 @@
+sample_id,clinical_subtype
+T1,TNBC
+T2,TNBC
+T3,TNBC
+E1,ER+
+E2,ER+
+E3,ER+

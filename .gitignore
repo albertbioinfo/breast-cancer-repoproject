@@ -1,0 +1,15 @@
+# Local environments, secrets, and Python caches
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# Large or regenerated data
+data/raw/
+data/processed/
+*.h5ad
+
+# Project-local caches and build artifacts
+.cache/
+*.egg-info/

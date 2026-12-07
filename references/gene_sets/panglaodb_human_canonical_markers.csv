@@ -1,0 +1,97 @@
+requested_cell_type,species,official_gene_symbol,cell_type,nicknames,ubiquitousness_index,product_description,gene_type,canonical_marker,germ_layer,organ,sensitivity_human,sensitivity_mouse,specificity_human,specificity_mouse
+T cells,Mm Hs,ITK,T cells,PSCTK2|LYK,0.004,IL2 inducible T cell kinase,protein-coding gene,1.0,Mesoderm,Immune system,0.0118577,0.186916,0.0,0.00253725
+T cells,Mm Hs,GZMK,T cells,TRYP2|PRSS,0.001,granzyme K,protein-coding gene,1.0,Mesoderm,Immune system,0.00395257,0.0934579,0.0,0.00026023
+T cells,Mm Hs,CXCR6,T cells,TYMSTR|STRL33|BONZO|CD186,0.014,C-X-C motif chemokine receptor 6,protein-coding gene,1.0,Mesoderm,Immune system,0.00395257,0.495327,0.000340252,0.0106694
+T cells,Mm Hs,IL18R1,T cells,IL1RRP|IL-1Rrp|CD218a,0.013,interleukin 18 receptor 1,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.331776,0.000680504,0.0123609
+T cells,Mm Hs,ICOS,T cells,AILIM|CD278,0.01,inducible T cell costimulator,protein-coding gene,1.0,Mesoderm,Immune system,0.0632411,0.369159,0.00204151,0.00618047
+T cells,Mm Hs,TRAF1,T cells,EBI6,0.01,TNF receptor associated factor 1,protein-coding gene,1.0,Mesoderm,Immune system,0.0513834,0.0,0.00204151,0.0
+T cells,Mm Hs,TXK,T cells,TKL|PSCTK5|BTKL|RLK|PTK4,0.003,TXK tyrosine kinase,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.0,0.00238176,0.0
+T cells,Mm Hs,CD163L1,T cells,M160|CD163B|SCARI2|WC1,0.003,CD163 molecule like 1,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.158879,0.00238176,0.00104092
+T cells,Mm Hs,CD8A,T cells,CD8,0.01,CD8a molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.166008,0.350467,0.00306227,0.0038384
+T cells,Mm Hs,BATF3,T cells,JUNDM1|SNFT,0.008,basic leucine zipper ATF-like transcription factor 3,protein-coding gene,1.0,Mesoderm,Immune system,0.0750988,0.0046729,0.00340252,0.00715633
+T cells,Mm Hs,LAT,T cells,,0.034,linker for activation of T cells,protein-coding gene,1.0,Mesoderm,Immune system,0.12253,0.869159,0.00476352,0.026023
+T cells,Mm Hs,CD6,T cells,Tp120,0.007,CD6 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.126482,0.149533,0.00544403,0.00409863
+T cells,Mm Hs,IFNG,T cells,,0.003,interferon gamma,protein-coding gene,1.0,Mesoderm,Immune system,0.0790514,0.11215,0.00680504,0.000195173
+T cells,Mm Hs,TNFRSF4,T cells,ACT35|OX40|CD134|TXGP1L,0.006,TNF receptor superfamily member 4,protein-coding gene,1.0,Mesoderm,Immune system,0.0909091,0.0,0.00816604,0.0
+T cells,Hs,PYHIN1,T cells,IFIX|MGC23885,0.002,pyrin and HIN domain family member 1,protein-coding gene,1.0,Mesoderm,Immune system,0.027668,0.0,0.00884655,0.0
+T cells,Mm Hs,LEF1,T cells,TCF1ALPHA|TCF10|TCF7L3,0.025,lymphoid enhancer binding factor 1,protein-coding gene,1.0,Mesoderm,Immune system,0.00790514,0.205607,0.00952705,0.0253074
+T cells,Mm Hs,SKAP1,T cells,SKAP55|SCAP1,0.028,src kinase associated phosphoprotein 1,protein-coding gene,1.0,Mesoderm,Immune system,0.0909091,0.0,0.0119088,0.0
+T cells,Hs,CCL4L2,T cells,,0.002,C-C motif chemokine ligand 4 like 2,protein-coding gene,1.0,Mesoderm,Immune system,0.0118577,0.0,0.0139503,0.0
+T cells,Mm Hs,MYB,T cells,c-myb,0.027,"MYB proto-oncogene, transcription factor",protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.242991,0.0146308,0.0253074
+T cells,Mm Hs,CCR7,T cells,BLR2|CDw197|CD197|CMKBR7|EBI1,0.016,C-C motif chemokine receptor 7,protein-coding gene,1.0,Mesoderm,Immune system,0.339921,0.0514019,0.0163321,0.0108646
+T cells,Mm Hs,CD4,T cells,,0.009,CD4 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.0355731,0.0654206,0.0173528,0.00676599
+T cells,Mm Hs,BRAF,T cells,BRAF1,0.025,"B-Raf proto-oncogene, serine/threonine kinase",protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.0046729,0.0173528,0.0281049
+T cells,Mm Hs,TCF7,T cells,TCF-1,0.03,transcription factor 7,protein-coding gene,1.0,Mesoderm,Immune system,0.205534,0.0,0.0217761,0.0
+T cells,Mm Hs,CCL20,T cells,LARC|MIP-3a|exodus-1|ST38|CKb4|SCYA20,0.005,C-C motif chemokine ligand 20,protein-coding gene,1.0,Mesoderm,Immune system,0.0395257,0.0,0.0248384,0.000910806
+T cells,Mm Hs,TRDC,T cells,,0.011,T cell receptor delta constant,other,1.0,Mesoderm,Immune system,0.0118577,0.0,0.0268799,0.0
+T cells,Mm Hs,IL7R,T cells,CD127|IL7RA,0.031,interleukin 7 receptor,protein-coding gene,1.0,Mesoderm,Immune system,0.545455,0.383178,0.0302824,0.0181511
+T cells,Mm Hs,CLEC2D,T cells,LLT1|CLAX|OCIL,0.029,C-type lectin domain family 2 member D,protein-coding gene,1.0,Mesoderm,Immune system,0.604743,0.0046729,0.0319837,0.0193221
+T cells,Mm Hs,CD3G,T cells,,0.048,CD3g molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.687747,0.906542,0.0326642,0.0286904
+T cells,Mm Hs,LCK,T cells,,0.048,"LCK proto-oncogene, Src family tyrosine kinase",protein-coding gene,1.0,Mesoderm,Immune system,0.648221,0.705607,0.0330044,0.0309023
+T cells,Mm Hs,CD247,T cells,CD3H|CD3Q|CD3Z,0.019,CD247 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.3083,0.275701,0.0336849,0.00884783
+T cells,Mm Hs,THY1,T cells,CD90,0.095,Thy-1 cell surface antigen,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.0,0.0350459,0.0
+T cells,Mm Hs,CD3E,T cells,,0.041,CD3e molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.810277,0.766355,0.0384485,0.0195823
+T cells,Mm Hs,DUSP2,T cells,PAC-1,0.042,dual specificity phosphatase 2,protein-coding gene,1.0,Mesoderm,Immune system,0.29249,0.17757,0.0398095,0.0370178
+T cells,Mm Hs,CD2,T cells,,0.04,CD2 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.715415,0.327103,0.04049,0.0255026
+T cells,Mm Hs,GZMA,T cells,HFSP|CTLA3,0.026,granzyme A,protein-coding gene,1.0,Mesoderm,Immune system,0.280632,0.336449,0.047295,0.0139223
+T cells,Mm Hs,CTSW,T cells,,0.026,cathepsin W,protein-coding gene,1.0,Mesoderm,Immune system,0.181818,0.261682,0.051378,0.0160692
+T cells,Mm Hs,CD7,T cells,LEU-9|TP41|Tp40,0.03,CD7 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.664032,0.196262,0.055461,0.013597
+T cells,Mm Hs,CD3D,T cells,T3D,0.053,CD3d molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.964427,0.864486,0.0571623,0.0262833
+T cells,Mm Hs,TRAC,T cells,,0.042,T cell receptor alpha constant,other,1.0,Mesoderm,Immune system,0.972332,0.0,0.0595441,0.0
+T cells,Mm Hs,CCL5,T cells,RANTES|SISd|TCP228|MGC17164|D17S136E|SCYA5,0.042,C-C motif chemokine ligand 5,protein-coding gene,1.0,Mesoderm,Immune system,0.347826,0.28972,0.0632868,0.0291458
+T cells,Mm Hs,TRBC2,T cells,TCRBC2,0.066,T cell receptor beta constant 2,other,1.0,Mesoderm,Immune system,0.940711,0.0,0.0833617,0.0
+T cells,Mm Hs,CD69,T cells,CLEC2C,0.024,CD69 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.434783,0.0654206,0.0833617,0.00657082
+T cells,Mm Hs,LTB,T cells,TNFSF3|TNFC,0.065,lymphotoxin beta,protein-coding gene,1.0,Mesoderm,Immune system,0.83004,0.518692,0.105818,0.0388394
+T cells,Hs,IL32,T cells,NK4|TAIF|TAIFb|TAIFd,0.036,interleukin 32,protein-coding gene,1.0,Mesoderm,Immune system,0.976285,0.0,0.138482,0.0
+T cells,Mm Hs,CXCR4,T cells,LESTR|NPY3R|HM89|NPYY3R|D2S201E|fusin|HSY3RR|CD184,0.04,C-X-C motif chemokine receptor 4,protein-coding gene,1.0,Mesoderm,Immune system,0.6917,0.0233645,0.155835,0.0085876
+T cells,Mm Hs,CD81,T cells,TAPA-1|TSPAN28|TAPA1,0.598,CD81 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.0474308,0.0607477,0.208574,0.709973
+T cells,Mm Hs,CD52,T cells,HE5|EDDM5|CDW52,0.181,CD52 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.916996,0.700935,0.222865,0.1523
+T cells,Mm Hs,S100A4,T cells,P9KA|18A2|PEL98|42A|CAPL,0.098,S100 calcium binding protein A4,protein-coding gene,1.0,Mesoderm,Immune system,0.849802,0.0,0.330044,0.0
+T cells,Mm Hs,JUNB,T cells,,0.387,"JunB proto-oncogene, AP-1 transcription factor subunit",protein-coding gene,1.0,Mesoderm,Immune system,0.675889,0.691589,0.515822,0.35645
+B cells,Mm Hs,CD72,B cells,LYB2|CD72b,0.003,CD72 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.0967742,0.0581395,0.0,0.00189209
+B cells,Mm Hs,CR2,B cells,CD21|C3DR,0.001,complement C3d receptor 2,protein-coding gene,1.0,Mesoderm,Immune system,0.0483871,0.0348837,0.0,0.0
+B cells,Mm Hs,KLHL6,B cells,FLJ00029,0.014,kelch like family member 6,protein-coding gene,1.0,Mesoderm,Immune system,0.0322581,0.135659,0.000319489,0.0140928
+B cells,Mm Hs,PAX5,B cells,BSAP,0.003,paired box 5,protein-coding gene,1.0,Mesoderm,Immune system,0.0483871,0.182171,0.000638978,0.000521955
+B cells,Mm Hs,VPREB1,B cells,VpreB|CD179A,0.003,V-set pre-B cell surrogate light chain 1,protein-coding gene,1.0,Mesoderm,Immune system,0.419355,0.0,0.000958466,0.0
+B cells,Mm Hs,LRMP,B cells,JAW1,0.015,lymphoid restricted membrane protein,protein-coding gene,1.0,Mesoderm,Immune system,0.0806452,0.22093,0.000958466,0.0125922
+B cells,Mm Hs,BACH2,B cells,BTBD25,0.003,BTB domain and CNC homolog 2,protein-coding gene,1.0,Mesoderm,Immune system,0.0322581,0.100775,0.000958466,0.00189209
+B cells,Mm Hs,CD22,B cells,SIGLEC-2|SIGLEC2,0.003,CD22 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.0967742,0.127907,0.00127796,0.000195733
+B cells,Mm Hs,LY6D,B cells,E48,0.03,lymphocyte antigen 6 family member D,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.906977,0.00127796,0.0216611
+B cells,Hs,FCER2,B cells,CLEC4J|CD23|CD23A|FCE2,0.002,Fc fragment of IgE receptor II,protein-coding gene,1.0,Mesoderm,Immune system,0.016129,0.0,0.00191693,0.0
+B cells,Mm Hs,BANK1,B cells,BANK|FLJ20706,0.006,B cell scaffold protein with ankyrin repeats 1,protein-coding gene,1.0,Mesoderm,Immune system,0.225806,0.232558,0.00415335,0.00130489
+B cells,Mm Hs,CD5,B cells,,0.004,CD5 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.0,0.00415335,0.00450186
+B cells,Mm Hs,VPREB3,B cells,8HS20,0.011,V-set pre-B cell surrogate light chain 3,protein-coding gene,1.0,Mesoderm,Immune system,0.629032,0.0,0.00479233,0.0
+B cells,Mm Hs,FAM129C,B cells,FLJ39802|BCNP1,0.003,family with sequence similarity 129 member C,protein-coding gene,1.0,Mesoderm,Immune system,0.145161,0.135659,0.00511182,6.52443e-05
+B cells,Mm Hs,IGHD,B cells,FLJ00382|FLJ46727|MGC29633,0.008,immunoglobulin heavy constant delta,other,1.0,Mesoderm,Immune system,0.177419,0.406977,0.00543131,0.000782932
+B cells,Mm Hs,CD19,B cells,,0.007,CD19 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.129032,0.356589,0.00543131,0.000195733
+B cells,Mm Hs,POU2AF1,B cells,OBF1|BOB1,0.01,POU class 2 associating factor 1,protein-coding gene,1.0,Mesoderm,Immune system,0.0967742,0.51938,0.0057508,0.000521955
+B cells,Mm Hs,BST1,B cells,CD157,0.008,bone marrow stromal cell antigen 1,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.0155039,0.00638978,0.00854701
+B cells,Mm Hs,TNFRSF13C,B cells,BAFFR|CD268,0.008,TNF receptor superfamily member 13C,protein-coding gene,1.0,Mesoderm,Immune system,0.451613,0.0,0.0105431,0.0
+B cells,Mm Hs,MS4A1,B cells,Bp35|MS4A2|CD20,0.014,membrane spanning 4-domains A1,protein-coding gene,1.0,Mesoderm,Immune system,0.483871,0.620155,0.0111821,0.00156586
+B cells,Mm Hs,CD40,B cells,Bp50|TNFRSF5,0.012,CD40 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.112903,0.0,0.0111821,0.0110263
+B cells,Mm Hs,PXK,B cells,FLJ20335|Slob,0.012,PX domain containing serine/threonine kinase like,protein-coding gene,1.0,Mesoderm,Immune system,0.016129,0.0813954,0.0111821,0.0111568
+B cells,Mm Hs,CD38,B cells,,0.016,CD38 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.145161,0.0775194,0.0115016,0.0150714
+B cells,Mm Hs,FCMR,B cells,TOSO|FAIM3,0.009,Fc fragment of IgM receptor,protein-coding gene,1.0,Mesoderm,Immune system,0.112903,0.406977,0.0115016,0.000913421
+B cells,Mm Hs,CD86,B cells,B7.2|B7-2|CD28LG2,0.026,CD86 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.0232558,0.0124601,0.0292947
+B cells,Mm Hs,SWAP70,B cells,KIAA0640|SWAP-70,0.019,switching B cell complex subunit SWAP70,protein-coding gene,1.0,Mesoderm,Immune system,0.0967742,0.0,0.0178914,0.0
+B cells,Mm Hs,IGLC3,B cells,,0.02,immunoglobulin lambda constant 3 (Kern-Oz+ marker),other,1.0,Mesoderm,Immune system,0.33871,0.806202,0.0204473,0.00371893
+B cells,Mm Hs,CD27,B cells,S152|Tp55|TNFRSF7,0.018,CD27 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.112903,0.0,0.0210863,0.0160501
+B cells,Mm Hs,CD79A,B cells,MB-1|IGA,0.024,CD79a molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.983871,0.914729,0.0246006,0.00339271
+B cells,Mm Hs,CD79B,B cells,IGB,0.028,CD79b molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.919355,0.926357,0.0255591,0.00835128
+B cells,Mm Hs,MME,B cells,CALLA|CD10,0.017,membrane metalloendopeptidase,protein-coding gene,1.0,Mesoderm,Immune system,0.0967742,0.0,0.0255591,0.0152672
+B cells,Mm Hs,EBF1,B cells,COE1|EBF,0.105,early B cell factor 1,protein-coding gene,1.0,Mesoderm,Immune system,0.354839,0.70155,0.028115,0.114439
+B cells,Mm Hs,IGLC2,B cells,,0.022,immunoglobulin lambda constant 2,other,1.0,Mesoderm,Immune system,0.612903,0.771318,0.0338658,0.00195733
+B cells,Mm Hs,IGHM,B cells,,0.078,immunoglobulin heavy constant mu,other,1.0,Mesoderm,Immune system,0.83871,0.968992,0.0396166,0.0677236
+B cells,Mm Hs,CCR7,B cells,BLR2|CDw197|CD197|CMKBR7|EBI1,0.016,C-C motif chemokine receptor 7,protein-coding gene,1.0,Mesoderm,Immune system,0.016129,0.251938,0.042492,0.00737261
+B cells,Mm Hs,SPN,B cells,LSN|CD43|GPL115,0.029,sialophorin,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.0,0.0517572,0.0
+B cells,Mm Hs,BCL11A,B cells,BCL11A-XL|BCL11A-L|BCL11A-S|CTIP1|HBFQTL5|ZNF856|EVI9,0.134,B cell CLL/lymphoma 11A,protein-coding gene,1.0,Mesoderm,Immune system,0.66129,0.104651,0.102556,0.143277
+B cells,Mm Hs,CD55,B cells,TC|CROM|DAF,0.037,CD55 molecule (Cromer blood group),protein-coding gene,1.0,Mesoderm,Immune system,0.0483871,0.197674,0.127476,0.0167026
+B cells,Mm Hs,CXCR4,B cells,LESTR|NPY3R|HM89|NPYY3R|D2S201E|fusin|HSY3RR|CD184,0.04,C-X-C motif chemokine receptor 4,protein-coding gene,1.0,Mesoderm,Immune system,0.83871,0.0620155,0.185623,0.00789457
+B cells,Hs,CD24,B cells,CD24A,0.039,CD24 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.370968,0.0,0.188498,0.0
+B cells,Hs,HLA-DRA,B cells,HLA-DRA1,0.039,"major histocompatibility complex, class II, DR alpha",protein-coding gene,1.0,Mesoderm,Immune system,0.935484,0.0,0.198083,0.0
+B cells,Mm Hs,PTPRC,B cells,T200|CD45,0.125,"protein tyrosine phosphatase, receptor type C",protein-coding gene,1.0,Mesoderm,Immune system,0.209677,0.341085,0.216294,0.102238
+B cells,Mm Hs,CD52,B cells,HE5|EDDM5|CDW52,0.181,CD52 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.870968,0.930233,0.266134,0.146865
+B cells,Mm Hs,HMGA1,B cells,HMGIY,0.084,high mobility group AT-hook 1,protein-coding gene,1.0,Mesoderm,Immune system,0.274194,0.0542636,0.295208,0.0266197
+B cells,Mm Hs,CD74,B cells,DHLAG,0.169,CD74 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.983871,0.94186,0.351438,0.111437
+B cells,Mm Hs,CD80,B cells,B7.1|B7-1|CD28LG|CD28LG1,0.0,CD80 molecule,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.0,0.0,0.000195733
+B cells,Mm Hs,TLR9,B cells,CD289,0.0,toll like receptor 9,protein-coding gene,1.0,Mesoderm,Immune system,0.0,0.0,0.0,0.0

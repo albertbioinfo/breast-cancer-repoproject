@@ -1,0 +1,7 @@
+signature,input_genes,detected_genes,missing_genes
+IFN-gamma response,200,200,
+T cells,49,49,
+B cells,47,47,
+Cytotoxic,13,13,
+TAM,12,12,
+Dysfunctional T-cell,24,24,
